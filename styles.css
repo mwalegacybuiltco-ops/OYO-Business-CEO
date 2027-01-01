@@ -24,3 +24,11 @@
 @media(min-width:721px) and (max-width:1100px){.workspace-switch{width:calc(100% - 44px)}}
 
 .setup-card{margin-bottom:18px}.setup-card h2{margin-top:0;color:#e6c477}.setup-card p{color:var(--muted);line-height:1.6}.storage-warning{margin-bottom:18px}
+
+/* Workspace type organization */
+.business-type-filter{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem;margin:0 0 1.1rem;color:var(--muted,#d2c9dd)}
+.business-type-filter label{font-size:.88rem;font-weight:600}
+.business-type-filter select{max-width:100%;min-width:13rem;width:auto;background:#261238;color:#f4d78c;border:1px solid #79628a;border-radius:9px;padding:.7rem .8rem;font:inherit}
+.business-type-group+.business-type-group{margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid #493454}
+.business-type-group>h3{font-family:Georgia,serif;font-weight:400;font-size:1.18rem;color:#e6c477;margin:0 0 .75rem}
+@media(max-width:560px){.business-type-filter{display:grid;gap:.4rem}.business-type-filter select{width:100%;min-width:0}}

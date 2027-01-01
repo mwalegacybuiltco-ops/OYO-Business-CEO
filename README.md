@@ -1,5 +1,5 @@
 # OYO Business CEO — Full PWA
-Version 1.0.0 | OYO Technologies
+Version 1.1.0 | OYO Technologies
 
 This is the full, clean-install application, not the demonstration. It starts with one empty business profile. There are no sample customers, invoices or financial records and no demo limits. The interface uses the OYO gold, black and deep-purple theme, with Georgia headings and system sans-serif body text.
 
@@ -13,8 +13,8 @@ This is the full, clean-install application, not the demonstration. It starts wi
 The assets, manifest, app ID, installation scope and service worker use relative URLs, so the app supports a GitHub Pages project subdirectory. Keep the files together. For updates, replace the files and increment the service worker cache version so the new shell is installed together.
 
 ## First setup
-- Open Manage Workspace and name your first business, choose online, physical or both, and set its currency.
-- Add additional businesses using **Add business**. Use the active-business selector and the business dropdown in new-record forms.
+- Open Manage Workspace and name your first business, choose Physical business, Digital business, or Both (physical & digital), and set its currency.
+- Add additional businesses using **Add business**. Use the active-business selector and grouped business dropdown in new-record forms. In Manage Workspace, use View by business type to filter between Physical, Digital, Both, or All business types. Earlier “Online business” backups automatically become Digital business.
 - Each business keeps separate leads, notes, calendar, finances, invoices, inventory and other records. The full-workspace backup includes every business.
 
 ## Included

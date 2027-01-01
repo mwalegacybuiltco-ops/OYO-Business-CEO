@@ -1,7 +1,7 @@
 /* OYO Business CEO — scoped offline app shell. */
 const SCOPE=self.registration.scope;
 const PREFIX='oyo-business-ceo-release:'+SCOPE+':';
-const CACHE=PREFIX+'v1.0.0';
+const CACHE=PREFIX+'v1.1.0';
 const FILES=['./','./index.html','./styles.css','./app.js','./manifest.json','./icon-192.png','./icon-512.png'];
 const ASSETS=new Set(FILES.map(f=>new URL(f,SCOPE).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(new URL(f,SCOPE),{cache:"reload"})))).then(()=>self.skipWaiting())));
